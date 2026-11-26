@@ -1,1 +1,13 @@
-Welcome to the inbxx-smart-addon-esphome wiki!
+# INBXX Smart Add-on – Home Assistant entities
+
+The firmware registers all entities automatically once Home Assistant has discovered
+the device (*Settings → Devices & services → ESPHome*). This wiki gives a short
+explanation of every entity.
+
+| Page | Contents |
+|------|----------|
+| [Control](Control) | Mode, profiles, thermostat, printer coupling, buttons |
+| [Sensors](Sensors) | Temperature, humidity, door, printer, errors |
+| [Settings](Settings) | Profile setpoints, dry time, LED settings |
+| [Lighting](Lighting) | Status light and extended light |
+| [Diagnostics](Diagnostics) | Heater/fan values, network, firmware |
