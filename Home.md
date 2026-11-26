@@ -11,3 +11,4 @@ explanation of every entity.
 | [Settings](Settings) | Profile setpoints, dry time, LED settings |
 | [Lighting](Lighting) | Status light and extended light |
 | [Diagnostics](Diagnostics) | Heater/fan values, network, firmware |
+| [Safety](Safety) | Safety features, faults and how to reset them |

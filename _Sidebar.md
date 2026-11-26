@@ -5,3 +5,4 @@
 - [Settings](Settings)
 - [Lighting](Lighting)
 - [Diagnostics](Diagnostics)
+- [Safety](Safety)
