@@ -6,6 +6,7 @@ explanation of every entity.
 
 | Page | Contents |
 |------|----------|
+| [Buttons](Buttons) | Operation on the device with the three buttons |
 | [Control](Control) | Mode, profiles, thermostat, printer coupling, buttons |
 | [Sensors](Sensors) | Temperature, humidity, door, printer, errors |
 | [Settings](Settings) | Profile setpoints, dry time, LED settings |
