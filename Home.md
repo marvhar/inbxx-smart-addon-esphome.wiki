@@ -4,8 +4,13 @@ The firmware registers all entities automatically once Home Assistant has discov
 the device (*Settings → Devices & services → ESPHome*). This wiki gives a short
 explanation of every entity.
 
+> [!IMPORTANT]
+> Before using the firmware, carry out the required modifications on the
+> [Hardware](Hardware) page.
+
 | Page | Contents |
 |------|----------|
+| [Hardware](Hardware) | Required hardware modifications (3.3 V supply) |
 | [Buttons](Buttons) | Operation on the device with the three buttons |
 | [Control](Control) | Mode, profiles, thermostat, printer coupling, buttons |
 | [Sensors](Sensors) | Temperature, humidity, door, printer, errors |

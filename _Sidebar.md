@@ -1,5 +1,6 @@
 **[Home](Home)**
 
+- [Hardware](Hardware)
 - [Buttons](Buttons)
 - [Control](Control)
 - [Sensors](Sensors)
