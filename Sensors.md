@@ -5,7 +5,7 @@
 | **Temperature** | °C | Chamber temperature (SHT4x). |
 | **Relative Humidity** | % | Chamber humidity (SHT4x). |
 | **Heater Temperature** | °C | Temperature at the heating element (NTC). |
-| **Door** | open/closed | Detected from a fast temperature drop – there is no door contact. Only active while heating is wanted; an open door pauses heating. |
+| **Door** | open/closed | Detected from a temperature drop while the heater is heating – there is no door contact. Only active while heating is wanted; an open door pauses heating. |
 | **Input Printer State** | running | Signal from the printer: on = printing. |
 | **Dry Remaining** | min | Remaining dry time in `Dry` mode, otherwise 0. |
 | **System Error** | Text | Current safety state (see below). |

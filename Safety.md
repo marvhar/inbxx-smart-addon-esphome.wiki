@@ -57,6 +57,10 @@ The highest of these requests sets the fan speed:
 
 ## Open door
 
-An open door is detected from a temperature drop of at least 2 K within 60 s.
+An open door is detected when the chamber temperature drops by at least 1.5 K
+within 2 minutes **although the heater is heating** – with the door closed, the
+chamber cannot cool down while the heater is on. Normal cooling while the heater
+is paused therefore never triggers the warning.
+
 Heating pauses until the temperature stops falling or rises again, or until the
 warning is cleared with **Door Reset**. The check is only active while heating is wanted.
