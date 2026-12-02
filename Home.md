@@ -14,7 +14,7 @@ explanation of every entity.
 | [Buttons](Buttons) | Operation on the device with the three buttons |
 | [Control](Control) | Mode, profiles, thermostat, printer coupling, buttons |
 | [Sensors](Sensors) | Temperature, humidity, door, printer, errors |
-| [Settings](Settings) | Profile setpoints, dry time, LED settings |
+| [Settings](Settings) | Profile target values, dry time, LED settings |
 | [Lighting](Lighting) | Status light and extended light |
 | [Diagnostics](Diagnostics) | Heater/fan values, network, firmware |
 | [Safety](Safety) | Safety features, faults and how to reset them |

@@ -8,7 +8,7 @@ fault is active.
 
 | Layer | How it works |
 |-------|--------------|
-| **Setpoint limit** | Target temperature can only be set between 30 and 55 °C – at least 5 K below the chamber shutdown limit. |
+| **Target temperature limit** | Target temperature can only be set between 30 and 55 °C – at least 5 K below the chamber shutdown limit. |
 | **Heater power limiter** | Predicts the heater temperature 30 s ahead (current value + rise rate) and reduces the maximum power linearly from 50 °C to 0 % at 58 °C. Keeps the heater well below the thermal fuse. Visible as *Heater Limit*. |
 | **Safety gate** | The thermostat never drives the heater directly. Its output passes a gate that applies the limiter and forces 0 % on any fault. |
 | **Fault latch** | A detected fault switches the heater off and stays active until it is acknowledged – even if the cause disappears on its own. |

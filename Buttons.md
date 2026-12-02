@@ -28,11 +28,11 @@ PLUS and MINUS switch between the pages while no edit mode is active.
 | Page | Shows | Short ACTION | Long ACTION |
 |------|-------|--------------|-------------|
 | **Main** | Mode (in `Dry` with remaining time), temperature, humidity, printer state | Change mode: `Off` → `Auto` → `Dry` → `Off` | – |
-| **Setpoints** | Target temperature, humidity setpoint, dry time | In edit mode: select the next value | Start / end edit mode |
+| **Setpoints** | Target temperature, target humidity, dry time | In edit mode: select the next value | Start / end edit mode |
 | **Profiles** | The three profiles; the active one has a frame | In edit mode: activate the highlighted profile | Start / end edit mode |
 | **Status** | Heater power, heater limit, heater temperature (with trend arrow), fan speed | – | – |
 
-## Editing the setpoints
+## Editing the target values
 
 1. Go to the **Setpoints** page.
 2. Hold **ACTION** for 1 s. The temperature value is highlighted.
@@ -55,7 +55,7 @@ values no longer match a profile. The profiles themselves stay unchanged.
 2. Hold **ACTION** for 1 s. The active profile is highlighted.
 3. **PLUS** moves the highlight up, **MINUS** down (wraps around).
 4. A short **ACTION** press activates the highlighted profile. Its temperature and
-   humidity become the new setpoints, and the frame moves to it.
+   humidity become the new target values, and the frame moves to it.
 5. Hold **ACTION** for 1 s again to leave edit mode.
 
 Profile names and values can only be changed in Home Assistant (see [Settings](Settings)).
